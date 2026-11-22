@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'bun:test';
 
-import app from './index';
+import app from '../../src';
 
 describe('Home page', () => {
   it('says hello', async () => {
