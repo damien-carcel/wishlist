@@ -1,7 +1,7 @@
 {
   "name": "wishlist",
   "scripts": {
-    "dev": "bun run --hot src/index.ts",
+    "dev": "bun run --hot src/app.tsx",
     "lint": "eslint",
     "format": "prettier '**/*.{js,jsx,mjs,ts,tsx,mts}'",
     "typecheck": "tsc --noEmit"
