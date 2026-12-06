@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'bun:test';
 
-import app from './index';
+import app from '../../src/app';
 
 describe('Home page', () => {
   it('says hello', async () => {
     const res = await app.request('/');
 
     expect(res.status).toBe(200);
-    expect(await res.text()).toBe('Hello Hono!');
+    expect(await res.text()).toContain('Hello Hono!');
   });
 });

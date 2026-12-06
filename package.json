@@ -1,12 +1,13 @@
 {
   "name": "wishlist",
   "scripts": {
-    "dev": "bun run --hot src/index.ts",
+    "dev": "bun run --hot src/app.tsx",
     "lint": "eslint",
     "format": "prettier '**/*.{js,jsx,mjs,ts,tsx,mts}'",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@hono/bun": "^1.0.1",
     "hono": "^4.13.23"
   },
   "devDependencies": {
